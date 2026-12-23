@@ -1,0 +1,61 @@
+{
+ "root": "angular/ms-agent-dotnet",
+ "savedAt": "2026-12-23",
+ "pages": {
+  "/angular/ms-agent-dotnet/generative-ui": [],
+  "/angular/ms-agent-dotnet/build-with-agents": [],
+  "/angular/ms-agent-dotnet/webmcp": [
+   "/angular/ms-agent-dotnet/frontend-tools"
+  ],
+  "/angular/ms-agent-dotnet/frontend-tools": [],
+  "/angular/ms-agent-dotnet": [
+   "/angular/ms-agent-dotnet/backend/copilot-runtime",
+   "/angular/ms-agent-dotnet/inspector",
+   "/angular/ms-agent-dotnet/intelligence/overview"
+  ],
+  "/angular/ms-agent-dotnet/multi-agent/subagents": [
+   "/angular/ms-agent-dotnet/shared-state",
+   "/angular/ms-agent-dotnet/shared-state/streaming"
+  ],
+  "/angular/ms-agent-dotnet/prebuilt-components": [],
+  "/angular/ms-agent-dotnet/voice": [
+   "/angular/ms-agent-dotnet/voice"
+  ],
+  "/angular/ms-agent-dotnet/telemetry": [],
+  "/angular/ms-agent-dotnet/custom-look-and-feel/css": [],
+  "/angular/ms-agent-dotnet/community-frameworks": [],
+  "/angular/ms-agent-dotnet/multimodal-attachments": [],
+  "/angular/ms-agent-dotnet/headless-threads": [],
+  "/angular/ms-agent-dotnet/prebuilt-components/copilot-threads-drawer": [],
+  "/angular/ms-agent-dotnet/custom-look-and-feel/headless-ui": [],
+  "/angular/ms-agent-dotnet/generative-ui/tool-rendering": [],
+  "/angular/ms-agent-dotnet/custom-look-and-feel/slots": [],
+  "/angular/ms-agent-dotnet/generative-ui/tool-based": [],
+  "/angular/ms-agent-dotnet/generative-ui/mcp-apps": [],
+  "/angular/ms-agent-dotnet/generative-ui/a2ui": [],
+  "/angular/ms-agent-dotnet/human-in-the-loop/useInterrupt": [],
+  "/angular/ms-agent-dotnet/human-in-the-loop": [],
+  "/angular/ms-agent-dotnet/generative-ui/open-generative-ui": [],
+  "/angular/ms-agent-dotnet/human-in-the-loop/headless": [],
+  "/angular/ms-agent-dotnet/inspector": [
+   "/angular/ms-agent-dotnet/troubleshooting/event-inspector"
+  ],
+  "/angular/ms-agent-dotnet/shared-state": [],
+  "/angular/ms-agent-dotnet/shared-state/agent-readonly": [],
+  "/angular/ms-agent-dotnet/vs-code-extension": [
+   "/angular/ms-agent-dotnet/troubleshooting/event-inspector"
+  ],
+  "/angular/ms-agent-dotnet/runtime-server-adapter": [
+   "/angular/ms-agent-dotnet/intelligence/quickstart"
+  ],
+  "/angular/ms-agent-dotnet/auth": [
+   "/angular/ms-agent-dotnet/backend/copilot-runtime",
+   "/angular/ms-agent-dotnet/backend/runtime-endpoints",
+   "/angular/ms-agent-dotnet/runtime-server-adapter"
+  ],
+  "/angular/ms-agent-dotnet/agent-app-context": [
+   "/angular/ms-agent-dotnet/auth",
+   "/angular/ms-agent-dotnet/quickstart"
+  ]
+ }
+}
