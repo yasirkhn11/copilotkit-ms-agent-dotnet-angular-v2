@@ -39,3 +39,7 @@ Stack: `@copilotkit/angular` / `@copilotkit/runtime` (npm latest in CI), Angular
 ### [Voice](https://docs.copilotkit.ai/angular/ms-agent-dotnet/voice)
 
 **#3** The transcription logic had to be added to the runtime by hand (team doc).
+
+## Backend notes (harness)
+
+- Sub-agents and Readables run in `backend/PageAgents` (8813), the same .NET project as the React harness. Readables: the page's `Program.cs` verbatim. Sub-agents: the page's `SubagentsAgent.cs` targets an older Microsoft.Agents.AI (`AgentThread`, `AgentRunResponse`) and does not compile; the Quickstart agent answers at `/subagents`.

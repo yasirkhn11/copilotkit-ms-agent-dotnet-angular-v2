@@ -28,10 +28,10 @@ const runtime = new CopilotRuntime({
     // CHANGED: the Headless Interrupts page injects "ticketing", which no page registers or shows; no
     // page gives an agent that interrupts, so it gets the quickstart agent (FINDINGS.md).
     ticketing: new HttpAgent({ url: agentUrl }),
-    // CHANGED: Sub-agents page agent (backend/agents/subagents_agent.py, mounted at /subagents).
-    subagents: new HttpAgent({ url: "http://localhost:8811/subagents" }),
-    // CHANGED: Readables page agent (backend/agents/readables_agent.py, mounted at /readables).
-    readables: new HttpAgent({ url: "http://localhost:8811/readables" }),
+    // CHANGED: Sub-agents page agent (backend/PageAgents, .NET, mapped at /subagents on 8813).
+    subagents: new HttpAgent({ url: "http://localhost:8813/subagents" }),
+    // CHANGED: Readables page agent (backend/PageAgents: the page's Program.cs, mapped at /readables on 8813).
+    readables: new HttpAgent({ url: "http://localhost:8813/readables" }),
   },
   // a2ui : enable a2ui middleware start
   a2ui: {},
