@@ -32,6 +32,17 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8312 | page runtimes (MyCopilotApp/runtime/pages-server.ts), one per guide page with a Python agent |
 |  | 8313 | Python agent server (backend/agent_server.py) |
 |  | 8319 | device mirror (autorecorder/actions/android-mirror.ts, started by the recorder): the emulator screen as the demo window |
+| copilotkit-langgraph-python-vue (`langgraph-python/vue`) | 5300 | frontend (Vite) |
+|  | 8370 | runtime (my-copilot-app/server.openai.ts, one runtime per path prefix) |
+|  | 8372 | page agents: chat (backend/a, langgraph dev) |
+|  | 8374 | page agents: generative UI (backend/b, langgraph dev) |
+|  | 8375 | the Vue quickstart's own server.ts (quickstart route only) |
+|  | 8376 | page agents: shared state, HITL, sub-agents and the guide agent for pages with no agent (backend/c, langgraph dev) |
+| copilotkit-langgraph-python-angular-qa (`langgraph-python/angular`) | 4410 | frontend (ng serve) |
+|  | 4411 | ng serve for frontend-headless/ (Headless UI page only) |
+|  | 8380 | Copilot Runtime (frontend/server.ts), /threads mount |
+|  | 8381 | quickstart agent (backend/main.py, the React LangGraph quickstart's FastAPI main.py) |
+|  | 8382 | Sub-agents graph (backend/c, langgraph dev) |
 | copilotkit-deepagents-python-react-native (`deepagents/react-native`) | 8320 | Metro (React Native dev server); the debug app reaches it at 10.0.2.2:8320 |
 |  | 8321 | quickstart Copilot Runtime (MyCopilotApp/server.ts) |
 |  | 8322 | page runtimes (MyCopilotApp/runtime/pages-server.ts, LangGraphAgent), one per guide page with an agent |
@@ -97,6 +108,11 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8513 | page agents group B (agent/group-b, LangGraph CLI: generative UI, shared state) |
 |  | 8514 | page agents group C (agent/group-c, LangGraph CLI: HITL, WebMCP, sub-agents, LangGraph pages) |
 |  | 8515 | the Vue quickstart's own server.ts (BuiltInAgent, quickstart route only) |
+| copilotkit-langgraph-typescript-angular-qa (`langgraph-typescript/angular`) | 4440 | frontend (ng serve) |
+|  | 4441 | ng serve for frontend-headless/ (Headless UI page only) |
+|  | 8440 | Copilot Runtime (frontend/server.ts), /threads mount, LangGraphAgents |
+|  | 8441 | quickstart agent (agent/, LangGraph CLI, graph sample_agent) |
+|  | 8442 | page agents (agent/group-c, LangGraph CLI: frontend tools for the guide pages, sub-agents) |
 | copilotkit-mastra-react (`mastra/react`) | 3210 | frontend (Next.js; guide pages' Mastra agents embedded via getLocalAgents; Copilot Runtimes at /api/copilotkit*, quickstart at /api/copilotkit-quickstart) |
 |  | 8211 | quickstart agent (backend/, the doc's Mastra project, `PORT=8211 npx mastra dev`) |
 | copilotkit-pydantic-ai-react (`pydantic-ai/react`) | 3220 | frontend (Next.js; Copilot Runtime at /api/copilotkit) |
@@ -260,7 +276,7 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 | copilotkit-ms-agent-dotnet-vue (`ms-agent-dotnet/vue`) | 5280 | frontend (Vite) |
 |  | 8680 | runtime (my-copilot-app/server.agents.ts, one CopilotRuntime per path prefix) |
 |  | 8681 | quickstart agent (backend/AGUIServer, .NET: the main .NET quickstart's Program.cs) |
-|  | 8682 | page agents (backend/PageAgents, .NET): build with agents, shared state, state rendering, tool rendering, HITL, readables, sub-agents |
+|  | 8682 | page agents (.NET): build with agents, shared state, HITL, readables, sub-agents |
 |  | 8685 | the Vue quickstart's own server.ts (BuiltInAgent, quickstart route only) |
 | copilotkit-ms-agent-dotnet-angular-v2 (`ms-agent-dotnet/angular`) | 4810 | frontend (ng serve) |
 |  | 4811 | ng serve for frontend-headless/ (Headless UI page only) |
@@ -268,4 +284,3 @@ Never 3000 / 8000 (QA-RULES §4). A new repo takes a free block and is added to 
 |  | 8810 | Copilot Runtime (frontend/server.ts): /api/copilotkit plus /threads, /voice, /auth mounts |
 |  | 8811 | agent (backend/AGUIServer, .NET: the main .NET quickstart's Program.cs, mapped at /) |
 |  | 8812 | Copilot Runtime for frontend-genui/ (frontend-genui/server.ts) |
-|  | 8813 | page agents (backend/PageAgents, .NET): Sub-agents and Readables pages |

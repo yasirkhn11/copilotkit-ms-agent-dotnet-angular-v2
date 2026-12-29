@@ -1,14 +1,10 @@
 # Findings: CopilotKit docs, Microsoft Agent Framework (.NET) + Angular
 
-Open doc defects for https://docs.copilotkit.ai/angular/ms-agent-dotnet. Statuses and reasons come from the team testing doc (`team-testing-doc.docx`, "Microsoft-agent-framework (.NET) > Angular - Ms Agent (Quickstart)" and "Angular Guides (MS Dotnet)"); the harness builds every page verbatim. Pages the team doc does not cover are `N/A` until the owner decides.
+Open doc defects for https://docs.copilotkit.ai/angular/ms-agent-dotnet. Statuses and reasons come from the team testing doc (`team-testing-doc.docx`, "Microsoft-agent-framework (.NET) > Angular - Ms Agent (Quickstart)" and "Angular Guides (MS Dotnet)"); the harness builds every page verbatim. Pages the team doc does not cover are `N/A` until the owner decides. A local probe on 2026-12-29 changed: Multimodal Attachments (now working), WebMCP (✅), Tool Call Rendering and Sub-agents (new breaks).
 
 Stack: `@copilotkit/angular` / `@copilotkit/runtime` (npm latest in CI), Angular 22 · `Microsoft.Agents.AI.Hosting.AGUI.AspNetCore` 1.19.0-preview.260822.1, `Microsoft.Agents.AI.OpenAI` 1.19.0 · .NET SDK 10.0, Node 26, npm 11 · Microsoft Windows 11 · docs snapshot 2026-12-23.
 
 ## Dev blockers
-
-### [Multimodal Attachments](https://docs.copilotkit.ai/angular/ms-agent-dotnet/multimodal-attachments)
-
-**#2** Marked failing in the team testing doc ("Not Working"); no further detail recorded.
 
 ### [A2UI](https://docs.copilotkit.ai/angular/ms-agent-dotnet/generative-ui/a2ui)
 
@@ -29,6 +25,14 @@ Stack: `@copilotkit/angular` / `@copilotkit/runtime` (npm latest in CI), Angular
 ### [Readables](https://docs.copilotkit.ai/angular/ms-agent-dotnet/agent-app-context)
 
 **#8** The page's frontend code is React (Next.js), not Angular (team doc).
+
+### [Tool Call Rendering](https://docs.copilotkit.ai/angular/ms-agent-dotnet/generative-ui/tool-rendering)
+
+**#9 New break.** The page's `getWeather` handler fetches `/api/weather`, which the page never defines and the Angular app does not serve. The card gets the app's `index.html` instead of weather. Two probes on 2026-12-29; the team doc had it working.
+
+### [Sub-agents](https://docs.copilotkit.ai/angular/ms-agent-dotnet/multi-agent/subagents)
+
+**#10 New break.** The page's `SubagentsAgent.cs` targets an older Microsoft.Agents.AI (`AgentThread`, `AgentRunResponse`) and does not compile, so no sub-agent ever runs. Two probes on 2026-12-29; the team doc had it working.
 
 ## Minor defects
 

@@ -56,13 +56,11 @@
    "child": true,
    "docPath": "multimodal-attachments",
    "reachable": "sidebar",
-   "status": "❌",
-   "findings": [
-    2
-   ],
+   "status": "✅",
+   "findings": [],
    "links": [],
    "notes": [
-    "Issue: marked \"Not Working\" in the team doc; no further detail recorded."
+    "Now working: both probes passed on 2026-12-29 (team doc had it Not Working)."
    ]
   },
   {
@@ -181,9 +179,13 @@
    "child": true,
    "docPath": "generative-ui/tool-rendering",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    9
+   ],
+   "notes": [
+    "Issue: the page's getWeather handler fetches /api/weather, which the page never defines; the card gets the Angular index.html instead of weather (new break, 2 probes 2026-12-29)."
+   ],
    "links": []
   },
   {
@@ -324,11 +326,11 @@
    "child": false,
    "docPath": "webmcp",
    "reachable": "sidebar",
-   "status": "N/A",
+   "status": "✅",
    "findings": [],
    "links": [],
    "notes": [
-    "Not covered by the team doc (Microsoft Agent Framework (.NET)); status for the owner to decide."
+    "Not covered by the team doc; both probes passed on 2026-12-29."
    ]
   },
   {
@@ -356,9 +358,13 @@
    "child": false,
    "docPath": "multi-agent/subagents",
    "reachable": "sidebar",
-   "status": "✅",
-   "findings": [],
-   "notes": [],
+   "status": "❌",
+   "findings": [
+    10
+   ],
+   "notes": [
+    "Issue: the page's SubagentsAgent.cs does not compile on the current Microsoft.Agents.AI; the supervisor never delegates to a sub-agent (new break, 2 probes 2026-12-29)."
+   ],
    "links": []
   },
   {
